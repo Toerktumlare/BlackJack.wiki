@@ -5,16 +5,18 @@ Library for running BlackJack simulations.
 
 ## Getting started ##
 
-To use this library its as simple as running a single line
+To use this library its just as simple as running a single line.
 
 ```
 play().then()
 ```
 
-And you have successfully played a single game of blackjack!
+Congratulations you have successfully played a single game of blackjack!
 
-But there is no use of playing blackjack if you didn\t know the outcome.
-So  we check the outcome by printing the statistics object.
+### Printing ###
+
+There is no use in playing blackjack if you don't know the outcome.
+So we check the outcome by printing the statistics.
 
 ```
 play()
@@ -22,6 +24,10 @@ play()
 
 INFO  se.andolf.blackjack.api.Statistics - Statistics { wins = 0, losses = 1, rounds = 1 }
 ```
+
+Im sorry but it looks like you lost that game.
+
+### Run more BlackJack ###
 
 If we want to run multiple rounds of blackjack we can do this in a single line.
 
