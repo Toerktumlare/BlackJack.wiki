@@ -14,13 +14,19 @@ Congratulations you have successfully played a single game of blackjack!
 ### Print the Outcome ###
 
 There is no use in playing blackjack if you don't know the outcome.
-So we check the outcome by printing the statistics.
+So we check the outcome by printing the results.
 
 ```
 play().print();
 
 Prints:
-Outcome { wins = 0, losses = 1, rounds = 1 }
+{
+  "game" : {
+    "rounds" : 1,
+    "hands" : 1,
+    "losses" : 1
+  }
+}
 ```
 
 Im sorry but it looks like you lost that game.
@@ -35,7 +41,14 @@ play().
    print();
 
 Prints:
-Outcome { wins = 3, losses = 7, rounds = 10 }
+{
+  "game" : {
+    "rounds" : 10,
+    "hands" : 10,
+    "wins" : 3,
+    "losses" : 7
+  }
+}
 ```
 
 ### Multiple players ###
@@ -49,6 +62,13 @@ play().
    print();
 
 Prints:
-Outcome { wins = 1, losses = 1, rounds = 1 }
+{
+  "game" : {
+    "rounds" : 2,
+    "hands" : 2,
+    "losses" : 1,
+    "wins" : 1
+  }
+}
 ```
 
